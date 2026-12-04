@@ -78,7 +78,7 @@ Website/
 
 1. Clone the repository and navigate into the project directory:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/m3lwyn404/ViewPulse.git
    cd Website
    ```
 

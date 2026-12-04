@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ViewPulse
 
-# Run and deploy your AI Studio app
+> **[Add a 1-sentence tagline here — e.g., AI-powered analytics and insights dashboard built with React, TypeScript, and Gemini.]**
 
-This contains everything you need to run your app locally.
+## Overview
+[Describe what ViewPulse does, the problem it solves, and who it is for.]
 
-View your app in AI Studio: https://ai.studio/apps/bc748bfd-ce8d-4cf6-9a95-4c56efed4596
+## Key Features
+* **Feature 1:** [Brief description]
+* **Feature 2:** [Brief description]
+* **AI Integration:** Powered by Google's Gemini API for [describe what Gemini does in your app].
 
-## Run Locally
+## Tech Stack
+* **Frontend:** React, TypeScript, Vite
+* **Backend:** Node.js / Express (`server.ts`)
+* **AI:** Google Gemini API
 
-**Prerequisites:**  Node.js
+## Getting Started
 
+### Prerequisites
+* [Node.js](https://nodejs.org) (v18 or higher recommended)
+* A [Google Gemini API Key](https://google.com)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Installation & Local Setup
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/m3lwyn404/ViewPulse.git
+   cd ViewPulse
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables:**
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+4. **Run the application:**
+   ```bash
+   npm run dev
+   ```
+   Open your browser and navigate to the local URL shown in your terminal (typically `http://localhost:5173` or `http://localhost:3000`).
+
+## Project Structure
+```text
+ViewPulse/
+├── public/          # Static assets
+├── src/             # Frontend source code
+├── server.ts        # Backend server entry point
+├── index.html       # Main HTML template
+├── package.json     # Dependencies and scripts
+└── vite.config.ts   # Vite configuration
+```
+

@@ -25,7 +25,7 @@ Website/
 │   └── assets/
 │       └── aistudio/
 │           ├── prototype_00ebb0a7.py
-│           └── screenshot_2026-11-01_17-50-34_4abe3c99.png
+│           
 ├── src/
 │   ├── components/
 │   │   ├── Charts/

@@ -1,6 +1,0 @@
-{
-  "name": "ViewPulse",
-  "description": "ViewPulse - Modern YouTube channel and video statistical intelligence platform with GSAP, Anime.js, and trigonometric visualizations.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
